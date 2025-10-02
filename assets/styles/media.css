@@ -1,0 +1,120 @@
+/* Медиа запросы */
+@media (max-width: 1200px) {
+
+}
+
+@media (max-width: 992px) {
+    .footer__wrapper{
+        gap: 20px;
+    }
+
+    .footer__socials{
+        gap: 15px;
+    }
+}
+
+/* Планшет */
+@media (max-width: 769px) {
+    .hero__title {
+        font-size: 52px;
+    }
+    .header__nav {
+        display: none;
+    }
+    .header__burger {
+        display: block;
+    }
+    .about__flex {
+        flex-direction: column;
+    }
+    .about__info {
+        max-width:none;
+    }
+    .about__cards {
+        margin-top: 40px;
+        justify-content: center;
+    }
+    .services__content {
+        flex-direction: column;
+        row-gap: 30px;
+    }
+    .services__wrapper {
+        justify-content: space-between;
+    }
+    .services__cards {
+        grid-template-columns: 1fr;
+        row-gap: 30px;
+    }
+
+    .newSletter{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer__nav{
+        justify-content: space-around;
+        gap: 20px;
+    }
+
+    .footer__about{
+        max-width: 135px;
+    }
+}
+
+@media (max-width: 500px) {
+
+     .hero__title{
+        font-size: 35px;
+    }
+    .hero__subtitle{
+        font-size: 11px;
+        font-weight: 400
+    }
+    .newSletter__form{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .newSletter__input{
+        width: 100%;
+        max-width: 250px;
+    }
+    .newSletter__btn{
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .services__wrapper{
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .about__cards{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .about__flex{
+        margin-top: 40px;
+    }
+
+
+    .services{
+        padding: 60px 0;
+    }
+
+    .get-in-touch{
+        padding: 58px 0 100px 0;
+    }
+    .copyright{
+        line-height: 20px;
+        padding: 20px 0;
+    }
+    .footer__nav{
+        row-gap: 40px;
+    }
+    .footer__socials{
+        width: 30px;
+        height: 30px;
+        column-gap: 25px;
+    }
+   
+}
